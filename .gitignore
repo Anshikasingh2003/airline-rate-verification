@@ -1,0 +1,27 @@
+# Power BI
+*.pbix.bak
+*.pbix.tmp
+TempSaves/
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# SQL Server local artefacts
+*.mdf
+*.ldf
+*.ndf
+
+# Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python (data generator)
+__pycache__/
+*.pyc
+.venv/
+
+# Local only - GitHub par nahi
+05_Documentation/
+06_Validation/

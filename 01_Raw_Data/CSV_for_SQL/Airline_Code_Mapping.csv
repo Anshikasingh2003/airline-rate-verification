@@ -1,0 +1,232 @@
+Lookup_Value,Mapping_Type,Airline_Code,Airline_ID,Airline_Name
+QR,Code,QR,AIR001,Qatar Airways
+157,AWB_Prefix,QR,AIR001,Qatar Airways
+QATAR,Alias,QR,AIR001,Qatar Airways
+Qatar Air,Alias,QR,AIR001,Qatar Airways
+QR Cargo,Alias,QR,AIR001,Qatar Airways
+Qatar Airways,Alias,QR,AIR001,Qatar Airways
+EK,Code,EK,AIR002,Emirates
+176,AWB_Prefix,EK,AIR002,Emirates
+EMIRATES,Alias,EK,AIR002,Emirates
+Emirates SkyCargo,Alias,EK,AIR002,Emirates
+Emirates,Alias,EK,AIR002,Emirates
+AI,Code,AI,AIR003,Air India
+098,AWB_Prefix,AI,AIR003,Air India
+AIR INDIA,Alias,AI,AIR003,Air India
+AirIndia,Alias,AI,AIR003,Air India
+AI Cargo,Alias,AI,AIR003,Air India
+Air India,Alias,AI,AIR003,Air India
+6E,Code,6E,AIR004,IndiGo
+312,AWB_Prefix,6E,AIR004,IndiGo
+INDIGO,Alias,6E,AIR004,IndiGo
+Indigo Airlines,Alias,6E,AIR004,IndiGo
+IndiGo,Alias,6E,AIR004,IndiGo
+SQ,Code,SQ,AIR005,Singapore Airlines
+618,AWB_Prefix,SQ,AIR005,Singapore Airlines
+SINGAPORE AIR,Alias,SQ,AIR005,Singapore Airlines
+SIA,Alias,SQ,AIR005,Singapore Airlines
+SQ Cargo,Alias,SQ,AIR005,Singapore Airlines
+Singapore Airlines,Alias,SQ,AIR005,Singapore Airlines
+LH,Code,LH,AIR006,Lufthansa
+020,AWB_Prefix,LH,AIR006,Lufthansa
+LUFTHANSA,Alias,LH,AIR006,Lufthansa
+Lufthansa Cargo,Alias,LH,AIR006,Lufthansa
+Lufthansa,Alias,LH,AIR006,Lufthansa
+BA,Code,BA,AIR007,British Airways
+125,AWB_Prefix,BA,AIR007,British Airways
+BRITISH AIRWAYS,Alias,BA,AIR007,British Airways
+British Air,Alias,BA,AIR007,British Airways
+British Airways,Alias,BA,AIR007,British Airways
+EY,Code,EY,AIR008,Etihad Airways
+607,AWB_Prefix,EY,AIR008,Etihad Airways
+ETIHAD,Alias,EY,AIR008,Etihad Airways
+Etihad,Alias,EY,AIR008,Etihad Airways
+EY Cargo,Alias,EY,AIR008,Etihad Airways
+Etihad Airways,Alias,EY,AIR008,Etihad Airways
+CX,Code,CX,AIR009,Cathay Pacific
+160,AWB_Prefix,CX,AIR009,Cathay Pacific
+CATHAY,Alias,CX,AIR009,Cathay Pacific
+Cathay Pacific Cargo,Alias,CX,AIR009,Cathay Pacific
+Cathay Pacific,Alias,CX,AIR009,Cathay Pacific
+TK,Code,TK,AIR010,Turkish Airlines
+235,AWB_Prefix,TK,AIR010,Turkish Airlines
+TURKISH,Alias,TK,AIR010,Turkish Airlines
+Turkish Cargo,Alias,TK,AIR010,Turkish Airlines
+Turkish Airlines,Alias,TK,AIR010,Turkish Airlines
+TG,Code,TG,AIR011,Thai Airways
+217,AWB_Prefix,TG,AIR011,Thai Airways
+THAI,Alias,TG,AIR011,Thai Airways
+Thai Airways Intl,Alias,TG,AIR011,Thai Airways
+Thai Airways,Alias,TG,AIR011,Thai Airways
+MH,Code,MH,AIR012,Malaysia Airlines
+232,AWB_Prefix,MH,AIR012,Malaysia Airlines
+MALAYSIA AIR,Alias,MH,AIR012,Malaysia Airlines
+MAB,Alias,MH,AIR012,Malaysia Airlines
+Malaysia Airlines,Alias,MH,AIR012,Malaysia Airlines
+KL,Code,KL,AIR013,KLM
+074,AWB_Prefix,KL,AIR013,KLM
+KLM Royal Dutch,Alias,KL,AIR013,KLM
+K.L.M,Alias,KL,AIR013,KLM
+KL Cargo,Alias,KL,AIR013,KLM
+KLM,Alias,KL,AIR013,KLM
+AF,Code,AF,AIR014,Air France
+057,AWB_Prefix,AF,AIR014,Air France
+AIR FRANCE,Alias,AF,AIR014,Air France
+Air France Cargo,Alias,AF,AIR014,Air France
+Air France,Alias,AF,AIR014,Air France
+SV,Code,SV,AIR015,Saudia
+065,AWB_Prefix,SV,AIR015,Saudia
+SAUDIA,Alias,SV,AIR015,Saudia
+Saudi Airlines,Alias,SV,AIR015,Saudia
+Saudia,Alias,SV,AIR015,Saudia
+WY,Code,WY,AIR016,Oman Air
+910,AWB_Prefix,WY,AIR016,Oman Air
+OMAN AIR,Alias,WY,AIR016,Oman Air
+Oman Aviation,Alias,WY,AIR016,Oman Air
+Oman Air,Alias,WY,AIR016,Oman Air
+UL,Code,UL,AIR017,SriLankan Airlines
+603,AWB_Prefix,UL,AIR017,SriLankan Airlines
+SRILANKAN,Alias,UL,AIR017,SriLankan Airlines
+Sri Lankan,Alias,UL,AIR017,SriLankan Airlines
+SriLankan Airlines,Alias,UL,AIR017,SriLankan Airlines
+GF,Code,GF,AIR018,Gulf Air
+072,AWB_Prefix,GF,AIR018,Gulf Air
+GULF AIR,Alias,GF,AIR018,Gulf Air
+Gulf,Alias,GF,AIR018,Gulf Air
+Gulf Air,Alias,GF,AIR018,Gulf Air
+KU,Code,KU,AIR019,Kuwait Airways
+229,AWB_Prefix,KU,AIR019,Kuwait Airways
+KUWAIT AIR,Alias,KU,AIR019,Kuwait Airways
+Kuwait Airways Corp,Alias,KU,AIR019,Kuwait Airways
+Kuwait Airways,Alias,KU,AIR019,Kuwait Airways
+UK,Code,UK,AIR020,Vistara
+228,AWB_Prefix,UK,AIR020,Vistara
+VISTARA,Alias,UK,AIR020,Vistara
+Tata SIA,Alias,UK,AIR020,Vistara
+UK Air,Alias,UK,AIR020,Vistara
+Vistara,Alias,UK,AIR020,Vistara
+SG,Code,SG,AIR021,SpiceJet
+775,AWB_Prefix,SG,AIR021,SpiceJet
+SPICEJET,Alias,SG,AIR021,SpiceJet
+Spice Jet,Alias,SG,AIR021,SpiceJet
+SpiceJet,Alias,SG,AIR021,SpiceJet
+JL,Code,JL,AIR022,Japan Airlines
+131,AWB_Prefix,JL,AIR022,Japan Airlines
+JAL,Alias,JL,AIR022,Japan Airlines
+Japan Air,Alias,JL,AIR022,Japan Airlines
+JL Cargo,Alias,JL,AIR022,Japan Airlines
+Japan Airlines,Alias,JL,AIR022,Japan Airlines
+NH,Code,NH,AIR023,All Nippon Airways
+205,AWB_Prefix,NH,AIR023,All Nippon Airways
+ANA,Alias,NH,AIR023,All Nippon Airways
+All Nippon,Alias,NH,AIR023,All Nippon Airways
+All Nippon Airways,Alias,NH,AIR023,All Nippon Airways
+KE,Code,KE,AIR024,Korean Air
+180,AWB_Prefix,KE,AIR024,Korean Air
+KOREAN AIR,Alias,KE,AIR024,Korean Air
+Korean Air Cargo,Alias,KE,AIR024,Korean Air
+Korean Air,Alias,KE,AIR024,Korean Air
+CZ,Code,CZ,AIR025,China Southern
+784,AWB_Prefix,CZ,AIR025,China Southern
+CHINA SOUTHERN,Alias,CZ,AIR025,China Southern
+China Southern Air,Alias,CZ,AIR025,China Southern
+China Southern,Alias,CZ,AIR025,China Southern
+MU,Code,MU,AIR026,China Eastern
+781,AWB_Prefix,MU,AIR026,China Eastern
+CHINA EASTERN,Alias,MU,AIR026,China Eastern
+China Eastern Air,Alias,MU,AIR026,China Eastern
+China Eastern,Alias,MU,AIR026,China Eastern
+CA,Code,CA,AIR027,Air China
+999,AWB_Prefix,CA,AIR027,Air China
+AIR CHINA,Alias,CA,AIR027,Air China
+Air China Cargo,Alias,CA,AIR027,Air China
+Air China,Alias,CA,AIR027,Air China
+ET,Code,ET,AIR028,Ethiopian Airlines
+071,AWB_Prefix,ET,AIR028,Ethiopian Airlines
+ETHIOPIAN,Alias,ET,AIR028,Ethiopian Airlines
+Ethiopian Cargo,Alias,ET,AIR028,Ethiopian Airlines
+Ethiopian Airlines,Alias,ET,AIR028,Ethiopian Airlines
+KQ,Code,KQ,AIR029,Kenya Airways
+706,AWB_Prefix,KQ,AIR029,Kenya Airways
+KENYA AIR,Alias,KQ,AIR029,Kenya Airways
+Kenya Airways Cargo,Alias,KQ,AIR029,Kenya Airways
+Kenya Airways,Alias,KQ,AIR029,Kenya Airways
+MS,Code,MS,AIR030,EgyptAir
+077,AWB_Prefix,MS,AIR030,EgyptAir
+EGYPTAIR,Alias,MS,AIR030,EgyptAir
+Egypt Air,Alias,MS,AIR030,EgyptAir
+EgyptAir,Alias,MS,AIR030,EgyptAir
+RJ,Code,RJ,AIR031,Royal Jordanian
+512,AWB_Prefix,RJ,AIR031,Royal Jordanian
+ROYAL JORDANIAN,Alias,RJ,AIR031,Royal Jordanian
+Royal Jordanian Air,Alias,RJ,AIR031,Royal Jordanian
+Royal Jordanian,Alias,RJ,AIR031,Royal Jordanian
+VS,Code,VS,AIR032,Virgin Atlantic
+932,AWB_Prefix,VS,AIR032,Virgin Atlantic
+VIRGIN,Alias,VS,AIR032,Virgin Atlantic
+Virgin Atlantic,Alias,VS,AIR032,Virgin Atlantic
+AY,Code,AY,AIR033,Finnair
+105,AWB_Prefix,AY,AIR033,Finnair
+FINNAIR,Alias,AY,AIR033,Finnair
+Finnair Cargo,Alias,AY,AIR033,Finnair
+Finnair,Alias,AY,AIR033,Finnair
+LX,Code,LX,AIR034,Swiss
+724,AWB_Prefix,LX,AIR034,Swiss
+SWISS,Alias,LX,AIR034,Swiss
+Swiss Intl,Alias,LX,AIR034,Swiss
+Swiss,Alias,LX,AIR034,Swiss
+OS,Code,OS,AIR035,Austrian Airlines
+257,AWB_Prefix,OS,AIR035,Austrian Airlines
+AUSTRIAN,Alias,OS,AIR035,Austrian Airlines
+Austrian Air,Alias,OS,AIR035,Austrian Airlines
+Austrian Airlines,Alias,OS,AIR035,Austrian Airlines
+SU,Code,SU,AIR036,Aeroflot
+555,AWB_Prefix,SU,AIR036,Aeroflot
+AEROFLOT,Alias,SU,AIR036,Aeroflot
+Aeroflot Russian,Alias,SU,AIR036,Aeroflot
+Aeroflot,Alias,SU,AIR036,Aeroflot
+QF,Code,QF,AIR037,Qantas
+081,AWB_Prefix,QF,AIR037,Qantas
+QANTAS,Alias,QF,AIR037,Qantas
+Qantas Freight,Alias,QF,AIR037,Qantas
+Qantas,Alias,QF,AIR037,Qantas
+PR,Code,PR,AIR038,Philippine Airlines
+079,AWB_Prefix,PR,AIR038,Philippine Airlines
+PHILIPPINE AIR,Alias,PR,AIR038,Philippine Airlines
+PAL,Alias,PR,AIR038,Philippine Airlines
+Philippine Airlines,Alias,PR,AIR038,Philippine Airlines
+VN,Code,VN,AIR039,Vietnam Airlines
+738,AWB_Prefix,VN,AIR039,Vietnam Airlines
+VIETNAM AIR,Alias,VN,AIR039,Vietnam Airlines
+Vietnam Airlines Cargo,Alias,VN,AIR039,Vietnam Airlines
+Vietnam Airlines,Alias,VN,AIR039,Vietnam Airlines
+GA,Code,GA,AIR040,Garuda Indonesia
+126,AWB_Prefix,GA,AIR040,Garuda Indonesia
+GARUDA,Alias,GA,AIR040,Garuda Indonesia
+Garuda Indonesia Cargo,Alias,GA,AIR040,Garuda Indonesia
+Garuda Indonesia,Alias,GA,AIR040,Garuda Indonesia
+BG,Code,BG,AIR041,Biman Bangladesh
+997,AWB_Prefix,BG,AIR041,Biman Bangladesh
+BIMAN,Alias,BG,AIR041,Biman Bangladesh
+Biman Bangladesh Air,Alias,BG,AIR041,Biman Bangladesh
+Biman Bangladesh,Alias,BG,AIR041,Biman Bangladesh
+RA,Code,RA,AIR042,Nepal Airlines
+285,AWB_Prefix,RA,AIR042,Nepal Airlines
+NEPAL AIR,Alias,RA,AIR042,Nepal Airlines
+RNAC,Alias,RA,AIR042,Nepal Airlines
+Nepal Airlines,Alias,RA,AIR042,Nepal Airlines
+G9,Code,G9,AIR043,Air Arabia
+514,AWB_Prefix,G9,AIR043,Air Arabia
+AIR ARABIA,Alias,G9,AIR043,Air Arabia
+Air Arabia Cargo,Alias,G9,AIR043,Air Arabia
+Air Arabia,Alias,G9,AIR043,Air Arabia
+FZ,Code,FZ,AIR044,flydubai
+141,AWB_Prefix,FZ,AIR044,flydubai
+FLYDUBAI,Alias,FZ,AIR044,flydubai
+Fly Dubai,Alias,FZ,AIR044,flydubai
+flydubai,Alias,FZ,AIR044,flydubai
+J9,Code,J9,AIR045,Jazeera Airways
+535,AWB_Prefix,J9,AIR045,Jazeera Airways
+JAZEERA,Alias,J9,AIR045,Jazeera Airways
+Jazeera Air,Alias,J9,AIR045,Jazeera Airways
+Jazeera Airways,Alias,J9,AIR045,Jazeera Airways

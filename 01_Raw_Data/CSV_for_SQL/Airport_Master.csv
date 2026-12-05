@@ -1,0 +1,52 @@
+Airport_Code,Airport_Name,City,Country,Region
+DEL,Indira Gandhi Intl,New Delhi,India,South Asia
+BOM,Chhatrapati Shivaji Maharaj Intl,Mumbai,India,South Asia
+MAA,Chennai Intl,Chennai,India,South Asia
+BLR,Kempegowda Intl,Bengaluru,India,South Asia
+HYD,Rajiv Gandhi Intl,Hyderabad,India,South Asia
+CCU,Netaji Subhas Chandra Bose Intl,Kolkata,India,South Asia
+COK,Cochin Intl,Kochi,India,South Asia
+AMD,Sardar Vallabhbhai Patel Intl,Ahmedabad,India,South Asia
+DXB,Dubai Intl,Dubai,UAE,Middle East
+DWC,Al Maktoum Intl,Dubai,UAE,Middle East
+AUH,Abu Dhabi Intl,Abu Dhabi,UAE,Middle East
+DOH,Hamad Intl,Doha,Qatar,Middle East
+RUH,King Khalid Intl,Riyadh,Saudi Arabia,Middle East
+JED,King Abdulaziz Intl,Jeddah,Saudi Arabia,Middle East
+KWI,Kuwait Intl,Kuwait City,Kuwait,Middle East
+BAH,Bahrain Intl,Manama,Bahrain,Middle East
+MCT,Muscat Intl,Muscat,Oman,Middle East
+LHR,Heathrow,London,UK,Europe
+LGW,Gatwick,London,UK,Europe
+FRA,Frankfurt,Frankfurt,Germany,Europe
+MUC,Munich,Munich,Germany,Europe
+CDG,Charles de Gaulle,Paris,France,Europe
+AMS,Schiphol,Amsterdam,Netherlands,Europe
+IST,Istanbul,Istanbul,Turkey,Europe
+ZRH,Zurich,Zurich,Switzerland,Europe
+VIE,Vienna,Vienna,Austria,Europe
+HEL,Helsinki,Helsinki,Finland,Europe
+SVO,Sheremetyevo,Moscow,Russia,Europe
+JFK,John F Kennedy Intl,New York,USA,North America
+ORD,O'Hare Intl,Chicago,USA,North America
+SIN,Changi,Singapore,Singapore,South East Asia
+KUL,Kuala Lumpur Intl,Kuala Lumpur,Malaysia,South East Asia
+BKK,Suvarnabhumi,Bangkok,Thailand,South East Asia
+HKG,Hong Kong Intl,Hong Kong,Hong Kong,East Asia
+NRT,Narita Intl,Tokyo,Japan,East Asia
+HND,Haneda,Tokyo,Japan,East Asia
+ICN,Incheon Intl,Seoul,South Korea,East Asia
+PVG,Pudong Intl,Shanghai,China,East Asia
+CAN,Baiyun Intl,Guangzhou,China,East Asia
+PEK,Capital Intl,Beijing,China,East Asia
+SYD,Kingsford Smith,Sydney,Australia,Oceania
+CMB,Bandaranaike Intl,Colombo,Sri Lanka,South Asia
+DAC,Hazrat Shahjalal Intl,Dhaka,Bangladesh,South Asia
+KTM,Tribhuvan Intl,Kathmandu,Nepal,South Asia
+MNL,Ninoy Aquino Intl,Manila,Philippines,South East Asia
+SGN,Tan Son Nhat,Ho Chi Minh City,Vietnam,South East Asia
+CGK,Soekarno-Hatta,Jakarta,Indonesia,South East Asia
+ADD,Bole Intl,Addis Ababa,Ethiopia,Africa
+NBO,Jomo Kenyatta Intl,Nairobi,Kenya,Africa
+CAI,Cairo Intl,Cairo,Egypt,Africa
+AMM,Queen Alia Intl,Amman,Jordan,Middle East

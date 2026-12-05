@@ -1,0 +1,13 @@
+Service_Code,Service_Name,Service_Category,Shipment_Type,Charge_Basis,Tax_Applicable,Service_Status
+IMPHND,Import Cargo Handling,Handling,Import,Per KG,Yes,Active
+EXPHND,Export Cargo Handling,Handling,Export,Per KG,Yes,Active
+SCR,Cargo Screening,Screening,Both,Per KG,Yes,Active
+XRAY,X-Ray Screening,Screening,Both,Per AWB,Yes,Active
+DOC,Documentation Charge,Documentation,Both,Per AWB,Yes,Active
+DOIMP,Delivery Order - Import,Documentation,Import,Per AWB,Yes,Active
+TSC,Terminal Service Charge,Handling,Both,Per AWB,Yes,Active
+AWBFEE,Airway Bill Fee,Documentation,Both,Fixed,No,Active
+DGHND,Dangerous Goods Handling,Handling,Both,Per KG,Yes,Active
+PERHND,Perishable Handling,Handling,Both,Per KG,Yes,Active
+COOL,Cold Storage,Handling,Both,Per KG,Yes,Active
+DEMUR,Demurrage / Storage,Handling,Import,Per KG,Yes,Active

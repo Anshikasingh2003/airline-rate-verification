@@ -1,0 +1,46 @@
+Airline_ID,Airline_Name,Airline_Code,Airline_Alias,Country,Currency,Contract_Status,Effective_From,Effective_To
+AIR001,Qatar Airways,QR,QR Cargo,Qatar,USD,Active,2025-01-01,2026-12-31
+AIR002,Emirates,EK,EMIRATES,UAE,AED,Active,2025-01-01,2026-12-31
+AIR003,Air India,AI,AIR INDIA,India,INR,Active,2025-01-01,2026-12-31
+AIR004,IndiGo,6E,6E,India,INR,Active,2025-01-01,2026-12-31
+AIR005,Singapore Airlines,SQ,SIA,Singapore,SGD,Active,2025-01-01,2026-12-31
+AIR006,Lufthansa,LH,LUFTHANSA,Germany,EUR,Active,2025-01-01,2026-12-31
+AIR007,British Airways,BA,BRITISH AIRWAYS,UK,GBP,Active,2025-01-01,2026-12-31
+AIR008,Etihad Airways,EY,ETIHAD,UAE,AED,Active,2025-01-01,2026-12-31
+AIR009,Cathay Pacific,CX,CX,Hong Kong,USD,Active,2025-01-01,2026-12-31
+AIR010,Turkish Airlines,TK,TURKISH,Turkey,EUR,Active,2025-01-01,2026-12-31
+AIR011,Thai Airways,TG,TG,Thailand,USD,Active,2025-01-01,2026-12-31
+AIR012,Malaysia Airlines,MH,MH,Malaysia,USD,Active,2025-01-01,2026-12-31
+AIR013,KLM,KL,KL Cargo,Netherlands,EUR,Active,2025-01-01,2026-12-31
+AIR014,Air France,AF,AIR FRANCE,France,EUR,Active,2025-01-01,2026-12-31
+AIR015,Saudia,SV,SV,Saudi Arabia,USD,Active,2025-01-01,2026-12-31
+AIR016,Oman Air,WY,WY,Oman,USD,Active,2025-01-01,2026-12-31
+AIR017,SriLankan Airlines,UL,SRILANKAN,Sri Lanka,USD,Active,2025-01-01,2026-12-31
+AIR018,Gulf Air,GF,GULF AIR,Bahrain,USD,Active,2025-01-01,2026-12-31
+AIR019,Kuwait Airways,KU,KUWAIT AIR,Kuwait,USD,Active,2025-01-01,2026-12-31
+AIR020,Vistara,UK,VISTARA,India,INR,Active,2025-01-01,2026-12-31
+AIR021,SpiceJet,SG,SPICEJET,India,INR,Active,2025-01-01,2026-12-31
+AIR022,Japan Airlines,JL,JL Cargo,Japan,USD,Active,2025-01-01,2026-12-31
+AIR023,All Nippon Airways,NH,NH,Japan,USD,Active,2025-01-01,2026-12-31
+AIR024,Korean Air,KE,KOREAN AIR,South Korea,USD,Active,2025-01-01,2026-12-31
+AIR025,China Southern,CZ,China Southern Air,China,USD,Active,2025-01-01,2026-12-31
+AIR026,China Eastern,MU,CHINA EASTERN,China,USD,Active,2025-01-01,2026-12-31
+AIR027,Air China,CA,Air China Cargo,China,USD,Active,2025-01-01,2026-12-31
+AIR028,Ethiopian Airlines,ET,Ethiopian Cargo,Ethiopia,USD,Active,2025-01-01,2026-12-31
+AIR029,Kenya Airways,KQ,Kenya Airways Cargo,Kenya,USD,Active,2025-01-01,2026-12-31
+AIR030,EgyptAir,MS,MS,Egypt,USD,Active,2025-01-01,2026-12-31
+AIR031,Royal Jordanian,RJ,RJ,Jordan,USD,Active,2025-01-01,2026-12-31
+AIR032,Virgin Atlantic,VS,VIRGIN,UK,GBP,Active,2025-01-01,2026-12-31
+AIR033,Finnair,AY,AY,Finland,EUR,Expired,2025-01-01,2025-12-31
+AIR034,Swiss,LX,LX,Switzerland,EUR,Active,2025-01-01,2026-12-31
+AIR035,Austrian Airlines,OS,OS,Austria,EUR,Active,2025-01-01,2026-12-31
+AIR036,Aeroflot,SU,AEROFLOT,Russia,USD,Active,2025-01-01,2026-12-31
+AIR037,Qantas,QF,QANTAS,Australia,USD,Active,2025-01-01,2026-12-31
+AIR038,Philippine Airlines,PR,PR,Philippines,USD,Expired,2025-01-01,2025-12-31
+AIR039,Vietnam Airlines,VN,VN,Vietnam,USD,Active,2025-01-01,2026-12-31
+AIR040,Garuda Indonesia,GA,GA,Indonesia,USD,Active,2025-01-01,2026-12-31
+AIR041,Biman Bangladesh,BG,BG,Bangladesh,USD,Active,2025-01-01,2026-12-31
+AIR042,Nepal Airlines,RA,NEPAL AIR,Nepal,USD,Active,2025-01-01,2026-12-31
+AIR043,Air Arabia,G9,AIR ARABIA,UAE,AED,Active,2025-01-01,2026-12-31
+AIR044,flydubai,FZ,FZ,UAE,AED,Active,2025-01-01,2026-12-31
+AIR045,Jazeera Airways,J9,JAZEERA,Kuwait,USD,Active,2025-01-01,2026-12-31

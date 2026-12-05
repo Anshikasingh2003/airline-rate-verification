@@ -1,0 +1,117 @@
+/*===========================================================================
+  DAX MEASURES  -  Airline Rate Verification & Revenue Leakage Analysis
+  Create a measure table (Home > Enter Data > blank table "_Measures")
+  or add these to Fact_Rate_Variance. Paste one measure at a time.
+===========================================================================*/
+
+-- ============ BASE AMOUNTS ============
+
+Total MIS Charges =
+SUM ( Fact_Rate_Variance[MIS_Charge_INR] )
+
+Expected Agreement Charges =
+SUM ( Fact_Rate_Variance[Expected_Charge_INR] )
+
+Total Rate Variance =
+SUM ( Fact_Rate_Variance[Rate_Variance_INR] )
+-- positive = billed above agreement, negative = billed below (lost revenue)
+
+
+-- ============ COUNTS ============
+
+Transaction Count =
+COUNTROWS ( Fact_Rate_Variance )
+
+Matched Count =
+CALCULATE ( [Transaction Count], Fact_Rate_Variance[Variance_Status] = "Match" )
+
+Mismatch Transaction Count =
+CALCULATE ( [Transaction Count], Fact_Rate_Variance[Is_Mismatch] = 1 )
+
+Undercharged Count =
+CALCULATE ( [Transaction Count],
+    Fact_Rate_Variance[Variance_Status] = "Undercharged (Leakage)" )
+
+Overcharged Count =
+CALCULATE ( [Transaction Count],
+    Fact_Rate_Variance[Variance_Status] = "Overcharged" )
+
+
+-- ============ ACCURACY ============
+
+Rate Accuracy % =
+DIVIDE ( [Matched Count], [Transaction Count], 0 )
+-- format as Percentage. Target KPI for Executive page.
+
+Mismatch Rate % =
+DIVIDE ( [Mismatch Transaction Count], [Transaction Count], 0 )
+
+
+-- ============ LEAKAGE / OVERCHARGE ============
+
+Potential Revenue Leakage =
+-1 *
+CALCULATE ( [Total Rate Variance],
+    Fact_Rate_Variance[Variance_Status] = "Undercharged (Leakage)" )
+-- shown as a positive INR figure = revenue the company under-billed vs agreement
+
+Overcharged Amount =
+CALCULATE ( [Total Rate Variance],
+    Fact_Rate_Variance[Variance_Status] = "Overcharged" )
+-- positive INR figure = amount billed above agreement (dispute / compliance risk)
+
+Net Revenue Impact =
+[Overcharged Amount] - [Potential Revenue Leakage]
+
+
+-- ============ RELATIVE / % VARIANCE ============
+
+Airline-wise Variance % =
+DIVIDE ( [Total Rate Variance], [Expected Agreement Charges], 0 )
+-- works at whatever airline(s) are in filter context; format as Percentage
+
+Leakage % of Expected =
+DIVIDE ( [Potential Revenue Leakage], [Expected Agreement Charges], 0 )
+
+
+-- ============ TIME INTELLIGENCE (needs Dim_Date marked as date table) ============
+
+Variance PM =                              -- previous month
+CALCULATE ( [Total Rate Variance], DATEADD ( Dim_Date[Date], -1, MONTH ) )
+
+Month-over-Month Variance =
+[Total Rate Variance] - [Variance PM]
+
+MoM Variance % =
+DIVIDE ( [Month-over-Month Variance], ABS ( [Variance PM] ), 0 )
+
+Leakage PM =
+CALCULATE ( [Potential Revenue Leakage], DATEADD ( Dim_Date[Date], -1, MONTH ) )
+
+MoM Leakage % =
+DIVIDE ( [Potential Revenue Leakage] - [Leakage PM], [Leakage PM], 0 )
+
+
+-- ============ DATA-QUALITY / AUDIT ============
+
+Rejected Records =
+COUNTROWS ( Error_Records )
+
+Avg Variance per Mismatch =
+DIVIDE ( [Total Rate Variance], [Mismatch Transaction Count], 0 )
+
+
+-- ============ DYNAMIC TITLE HELPERS (optional, nice touch) ============
+
+KPI Accuracy Title =
+"Rate Accuracy: " & FORMAT ( [Rate Accuracy %], "0.0%" )
+
+Leakage Headline =
+"Potential Leakage: " & FORMAT ( [Potential Revenue Leakage], "#,##0" ) & " INR"
+
+
+-- ============ DESTINATION-ROLE MEASURES (inactive relationship) ============
+
+MIS Charges by Destination =
+CALCULATE ( [Total MIS Charges],
+    USERELATIONSHIP ( Dim_Airport[Airport_Code], Fact_Rate_Variance[Destination] ) )
